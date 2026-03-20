@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.13" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="C01.Domain\" />
+    <Folder Include="C02.APPLICATION\" />
+    <Folder Include="C03.Infra\" />
+    <Folder Include="C03.Infra\Data\" />
+    <Folder Include="C04.Controllers\" />
+  </ItemGroup>
+
+</Project>
